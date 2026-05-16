@@ -7,105 +7,103 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		13B07FBC1A68108700A75B9A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB61A68108700A75B9A /* ContentView.swift */; };
-		13B07FBD1A68108700A75B9A /* FreeMusicPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* FreeMusicPlayerApp.swift */; };
-		13B07FBE1A68108700A75B9A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Assets.xcassets */; };
-		13B07FBF1A68108700A75B9A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB41A68108700A75B9A /* Preview Assets.xcassets */; };
-		2A1F4C6D2B3E5F7A9C8E0D1 /* MusicSearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1F4C6D2B3E5F7A9C8E0D2 /* MusicSearchViewModel.swift */; };
-		2A1F4C6E2B3E5F7A9C8E0D3 /* MusicPlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1F4C6E2B3E5F7A9C8E0D3 /* MusicPlayerViewModel.swift */; };
-		2A1F4C6F2B3E5F7A9C8E0D4 /* HistoryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1F4C6F2B3E5F7A9C8E0D4 /* HistoryManager.swift */; };
-		2A1F4C702B3E5F7A9C8E0D5 /* AudioExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1F4C702B3E5F7A9C8E0D5 /* AudioExtractor.swift */; };
-		2A1F4C712B3E5F7A9C8E0D6 /* SearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1F4C712B3E5F7A9C8E0D6 /* SearchService.swift */; };
-		2A1F4C722B3E5F7A9C8E0D7 /* MusicItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1F4C722B3E5F7A9C8E0D7 /* MusicItem.swift */; };
-		2A1F4C732B3E5F7A9C8E0D8 /* HistoryItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1F4C732B3E5F7A9C8E0D8 /* HistoryItem.swift */; };
+		B2823E162C7B5A3E00D6E8F1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2823E152C7B5A3E00D6E8F1 /* ContentView.swift */; };
+		B2823E182C7B5A3E00D6E8F1 /* FreeMusicPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2823E172C7B5A3E00D6E8F1 /* FreeMusicPlayerApp.swift */; };
+		B2823E1A2C7B5A3E00D6E8F1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B2823E192C7B5A3E00D6E8F1 /* Assets.xcassets */; };
+		B2823E1C2C7B5A3E00D6E8F1 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B2823E1B2C7B5A3E00D6E8F1 /* Preview Assets.xcassets */; };
+		B2823E2E2C7B5D3E00D6E8F1 /* MusicSearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2823E2D2C7B5D3E00D6E8F1 /* MusicSearchViewModel.swift */; };
+		B2823E302C7B5D3E00D6E8F1 /* MusicPlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2823E2F2C7B5D3E00D6E8F1 /* MusicPlayerViewModel.swift */; };
+		B2823E362C7B5D3E00D6E8F1 /* HistoryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2823E352C7B5D3E00D6E8F1 /* HistoryManager.swift */; };
+		B2823E382C7B5D3E00D6E8F1 /* AudioExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2823E372C7B5D3E00D6E8F1 /* AudioExtractor.swift */; };
+		B2823E3A2C7B5D3E00D6E8F1 /* SearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2823E392C7B5D3E00D6E8F1 /* SearchService.swift */; };
+		B2823E3C2C7B5D3E00D6E8F1 /* MusicItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2823E3B2C7B5D3E00D6E8F1 /* MusicItem.swift */; };
+		B2823E3E2C7B5D3E00D6E8F1 /* HistoryItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2823E3D2C7B5D3E00D6E8F1 /* HistoryItem.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		13B07FB51A68108700A75B9A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		13B07FB61A68108700A75B9A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		13B07FB71A68108700A75B9A /* FreeMusicPlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeMusicPlayerApp.swift; sourceTree = "<group>"; };
-		13B07FB41A68108700A75B9A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		13B07FB01A68108700A75B9A /* FreeMusicPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FreeMusicPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		2A1F4C6D2B3E5F7A9C8E0D2 /* MusicSearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicSearchViewModel.swift; sourceTree = "<group>"; };
-		2A1F4C6E2B3E5F7A9C8E0D3 /* MusicPlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicPlayerViewModel.swift; sourceTree = "<group>"; };
-		2A1F4C6F2B3E5F7A9C8E0D4 /* HistoryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryManager.swift; sourceTree = "<group>"; };
-		2A1F4C702B3E5F7A9C8E0D5 /* AudioExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioExtractor.swift; sourceTree = "<group>"; };
-		2A1F4C712B3E5F7A9C8E0D6 /* SearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchService.swift; sourceTree = "<group>"; };
-		2A1F4C722B3E5F7A9C8E0D7 /* MusicItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicItem.swift; sourceTree = "<group>"; };
-		2A1F4C732B3E5F7A9C8E0D8 /* HistoryItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryItem.swift; sourceTree = "<group>"; };
+		B2823E122C7B5A3E00D6E8F1 /* FreeMusicPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FreeMusicPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2823E152C7B5A3E00D6E8F1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B2823E172C7B5A3E00D6E8F1 /* FreeMusicPlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeMusicPlayerApp.swift; sourceTree = "<group>"; };
+		B2823E192C7B5A3E00D6E8F1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B2823E1B2C7B5A3E00D6E8F1 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B2823E1F2C7B5A3E00D6E8F1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B2823E2D2C7B5D3E00D6E8F1 /* MusicSearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicSearchViewModel.swift; sourceTree = "<group>"; };
+		B2823E2F2C7B5D3E00D6E8F1 /* MusicPlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicPlayerViewModel.swift; sourceTree = "<group>"; };
+		B2823E352C7B5D3E00D6E8F1 /* HistoryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryManager.swift; sourceTree = "<group>"; };
+		B2823E372C7B5D3E00D6E8F1 /* AudioExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioExtractor.swift; sourceTree = "<group>"; };
+		B2823E392C7B5D3E00D6E8F1 /* SearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchService.swift; sourceTree = "<group>"; };
+		B2823E3B2C7B5D3E00D6E8F1 /* MusicItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicItem.swift; sourceTree = "<group>"; };
+		B2823E3D2C7B5D3E00D6E8F1 /* HistoryItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryItem.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		13B07F8C1A68108700A75B9A /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
+		B2823E0F2C7B5A3E00D6E8F1 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		83CBB9F61A601CBA00E9B192 = {
+		B2823E092C7B5A3E00D6E8F1 = {
 			isa = PBXGroup;
 			children = (
-				13B07FAE1A68108700A75B9A /* FreeMusicPlayer */,
-				13B07FB81A68108700A75B9A /* Products */,
+				B2823E142C7B5A3E00D6E8F1 /* FreeMusicPlayer */,
+				B2823E132C7B5A3E00D6E8F1 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		13B07FAE1A68108700A75B9A /* FreeMusicPlayer */ = {
+		B2823E132C7B5A3E00D6E8F1 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				13B07FB71A68108700A75B9A /* FreeMusicPlayerApp.swift */,
-				13B07FB61A68108700A75B9A /* ContentView.swift */,
-				13B07FB51A68108700A75B9A /* Assets.xcassets */,
-				3A1F4C6D2B3E5F7A9C8E0D9 /* Preview Content */,
-				4A1F4C6D2B3E5F7A9C8E0DA /* Models */,
-				5A1F4C6D2B3E5F7A9C8E0DB /* ViewModels */,
-				6A1F4C6D2B3E5F7A9C8E0DC /* Services */,
+				B2823E122C7B5A3E00D6E8F1 /* FreeMusicPlayer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B2823E142C7B5A3E00D6E8F1 /* FreeMusicPlayer */ = {
+			isa = PBXGroup;
+			children = (
+				B2823E172C7B5A3E00D6E8F1 /* FreeMusicPlayerApp.swift */,
+				B2823E152C7B5A3E00D6E8F1 /* ContentView.swift */,
+				B2823E192C7B5A3E00D6E8F1 /* Assets.xcassets */,
+				B2823E202C7B5A3E00D6E8F1 /* Preview Content */,
+				B2823E1F2C7B5A3E00D6E8F1 /* Info.plist */,
+				B2823E2C2C7B5D3E00D6E8F1 /* ViewModels */,
+				B2823E322C7B5D3E00D6E8F1 /* Models */,
+				B2823E342C7B5D3E00D6E8F1 /* Services */,
 			);
 			path = FreeMusicPlayer;
 			sourceTree = "<group>";
 		};
-		13B07FB81A68108700A75B9A /* Products */ = {
+		B2823E202C7B5A3E00D6E8F1 /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
-				13B07FB01A68108700A75B9A /* FreeMusicPlayer.app */,
-			);
-		};
-		3A1F4C6D2B3E5F7A9C8E0D9 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				13B07FB41A68108700A75B9A /* Preview Assets.xcassets */,
+				B2823E1B2C7B5A3E00D6E8F1 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
-		4A1F4C6D2B3E5F7A9C8E0DA /* Models */ = {
+		B2823E2C2C7B5D3E00D6E8F1 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
-				2A1F4C722B3E5F7A9C8E0D7 /* MusicItem.swift */,
-				2A1F4C732B3E5F7A9C8E0D8 /* HistoryItem.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		5A1F4C6D2B3E5F7A9C8E0DB /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				2A1F4C6D2B3E5F7A9C8E0D2 /* MusicSearchViewModel.swift */,
-				2A1F4C6E2B3E5F7A9C8E0D3 /* MusicPlayerViewModel.swift */,
+				B2823E2D2C7B5D3E00D6E8F1 /* MusicSearchViewModel.swift */,
+				B2823E2F2C7B5D3E00D6E8F1 /* MusicPlayerViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
 		};
-		6A1F4C6D2B3E5F7A9C8E0DC /* Services */ = {
+		B2823E322C7B5D3E00D6E8F1 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				2A1F4C712B3E5F7A9C8E0D6 /* SearchService.swift */,
-				2A1F4C702B3E5F7A9C8E0D5 /* AudioExtractor.swift */,
-				2A1F4C6F2B3E5F7A9C8E0D4 /* HistoryManager.swift */,
+				B2823E3B2C7B5D3E00D6E8F1 /* MusicItem.swift */,
+				B2823E3D2C7B5D3E00D6E8F1 /* HistoryItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B2823E342C7B5D3E00D6E8F1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B2823E392C7B5D3E00D6E8F1 /* SearchService.swift */,
+				B2823E372C7B5D3E00D6E8F1 /* AudioExtractor.swift */,
+				B2823E352C7B5D3E00D6E8F1 /* HistoryManager.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -113,39 +111,37 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		13B07F861A68108700A75B9A /* FreeMusicPlayer */ = {
+		B2823E112C7B5A3E00D6E8F1 /* FreeMusicPlayer */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 13B07F961A68108700A75B9A /* Build configuration list for PBXNativeTarget "FreeMusicPlayer" */;
+			buildConfigurationList = B2823E212C7B5A3E00D6E8F1 /* Build configuration list for PBXNativeTarget "FreeMusicPlayer" */;
 			buildPhases = (
-				13B07F871A68108700A75B9A /* Sources */,
-				13B07F8C1A68108700A75B9A /* Frameworks */,
-				13B07F8E1A68108700A75B9A /* Resources */,
+				B2823E0E2C7B5A3E00D6E8F1 /* Sources */,
+				B2823E0F2C7B5A3E00D6E8F1 /* Frameworks */,
+				B2823E102C7B5A3E00D6E8F1 /* Resources */,
 			);
-			buildRules = (
-			);
-			dependencies = (
-			);
+			buildRules = ();
+			dependencies = ();
 			name = FreeMusicPlayer;
 			productName = FreeMusicPlayer;
-			productReference = 13B07FB01A68108700A75B9A /* FreeMusicPlayer.app */;
+			productReference = B2823E122C7B5A3E00D6E8F1 /* FreeMusicPlayer.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		83CBB9F71A601CBA00E9B192 = {
+		B2823E0A2C7B5A3E00D6E8F1 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					13B07F861A68108700A75B9A = {
+					B2823E112C7B5A3E00D6E8F1 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "FreeMusicPlayer" */;
+			buildConfigurationList = B2823E0B2C7B5A3E00D6E8F1 /* Build configuration list for PBXProject "FreeMusicPlayer" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -153,49 +149,49 @@
 				en,
 				Base,
 			);
-			mainGroup = 83CBB9F61A601CBA00E9B192;
-			productRefGroup = 13B07FB81A68108700A75B9A /* Products */;
+			mainGroup = B2823E092C7B5A3E00D6E8F1;
+			productRefGroup = B2823E132C7B5A3E00D6E8F1 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				13B07F861A68108700A75B9A /* FreeMusicPlayer */,
+				B2823E112C7B5A3E00D6E8F1 /* FreeMusicPlayer */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		13B07F8E1A68108700A75B9A /* Resources */ = {
+		B2823E102C7B5A3E00D6E8F1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				13B07FBE1A68108700A75B9A /* Assets.xcassets in Resources */,
-				13B07FBF1A68108700A75B9A /* Preview Assets.xcassets in Resources */,
+				B2823E1A2C7B5A3E00D6E8F1 /* Assets.xcassets in Resources */,
+				B2823E1C2C7B5A3E00D6E8F1 /* Preview Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		13B07F871A68108700A75B9A /* Sources */ = {
+		B2823E0E2C7B5A3E00D6E8F1 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				13B07FBD1A68108700A75B9A /* FreeMusicPlayerApp.swift in Sources */,
-				13B07FBC1A68108700A75B9A /* ContentView.swift in Sources */,
-				2A1F4C6D2B3E5F7A9C8E0D1 /* MusicSearchViewModel.swift in Sources */,
-				2A1F4C6E2B3E5F7A9C8E0D3 /* MusicPlayerViewModel.swift in Sources */,
-				2A1F4C6F2B3E5F7A9C8E0D4 /* HistoryManager.swift in Sources */,
-				2A1F4C702B3E5F7A9C8E0D5 /* AudioExtractor.swift in Sources */,
-				2A1F4C712B3E5F7A9C8E0D6 /* SearchService.swift in Sources */,
-				2A1F4C722B3E5F7A9C8E0D7 /* MusicItem.swift in Sources */,
-				2A1F4C732B3E5F7A9C8E0D8 /* HistoryItem.swift in Sources */,
+				B2823E182C7B5A3E00D6E8F1 /* FreeMusicPlayerApp.swift in Sources */,
+				B2823E162C7B5A3E00D6E8F1 /* ContentView.swift in Sources */,
+				B2823E2E2C7B5D3E00D6E8F1 /* MusicSearchViewModel.swift in Sources */,
+				B2823E302C7B5D3E00D6E8F1 /* MusicPlayerViewModel.swift in Sources */,
+				B2823E362C7B5D3E00D6E8F1 /* HistoryManager.swift in Sources */,
+				B2823E382C7B5D3E00D6E8F1 /* AudioExtractor.swift in Sources */,
+				B2823E3A2C7B5D3E00D6E8F1 /* SearchService.swift in Sources */,
+				B2823E3C2C7B5D3E00D6E8F1 /* MusicItem.swift in Sources */,
+				B2823E3E2C7B5D3E00D6E8F1 /* HistoryItem.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		13B07F941A68108700A75B9A /* Debug */ = {
+		B2823E1D2C7B5A3E00D6E8F1 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -258,7 +254,51 @@
 			};
 			name = Debug;
 		};
-		13B07F951A68108700A75B9A /* Release */ = {
+		B2823E222C7B5A3E00D6E8F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_FILE = FreeMusicPlayer/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "免费音乐播放器";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2024";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.freemusic.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B2823E232C7B5A3E00D6E8F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_FILE = FreeMusicPlayer/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "免费音乐播放器";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2024";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.freemusic.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B2823E1E2C7B5A3E00D6E8F1 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -315,51 +355,7 @@
 			};
 			name = Release;
 		};
-		13B07F971A68108700A75B9A /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEAD_CODE_STRIPPING = YES;
-				INFOPLIST_FILE = FreeMusicPlayer/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "免费音乐播放器";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2024";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.freemusic.player;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Debug;
-		};
-		13B07F981A68108700A75B9A /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEAD_CODE_STRIPPING = YES;
-				INFOPLIST_FILE = FreeMusicPlayer/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "免费音乐播放器";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2024";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.freemusic.player;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Release;
-		};
-		83CBB9FB1A601CBA00E9B192 /* Debug */ = {
+		B2823E0C2C7B5A3E00D6E8F1 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -421,7 +417,7 @@
 			};
 			name = Debug;
 		};
-		83CBB9FC1A601CBA00E9B192 /* Release */ = {
+		B2823E0D2C7B5A3E00D6E8F1 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -480,20 +476,20 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		13B07F961A68108700A75B9A /* Build configuration list for PBXNativeTarget "FreeMusicPlayer" */ = {
+		B2823E0B2C7B5A3E00D6E8F1 /* Build configuration list for PBXProject "FreeMusicPlayer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				13B07F971A68108700A75B9A /* Debug */,
-				13B07F981A68108700A75B9A /* Release */,
+				B2823E0C2C7B5A3E00D6E8F1 /* Debug */,
+				B2823E0D2C7B5A3E00D6E8F1 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "FreeMusicPlayer" */ = {
+		B2823E212C7B5A3E00D6E8F1 /* Build configuration list for PBXNativeTarget "FreeMusicPlayer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				83CBB9FB1A601CBA00E9B192 /* Debug */,
-				83CBB9FC1A601CBA00E9B192 /* Release */,
+				B2823E222C7B5A3E00D6E8F1 /* Debug */,
+				B2823E232C7B5A3E00D6E8F1 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -501,5 +497,5 @@
 /* End XCConfigurationList section */
 
 	};
-	rootObject = 83CBB9F71A601CBA00E9B192;
+	rootObject = B2823E0A2C7B5A3E00D6E8F1 /* Project object */;
 }
