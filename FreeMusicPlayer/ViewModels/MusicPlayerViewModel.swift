@@ -29,8 +29,11 @@ class MusicPlayerViewModel: ObservableObject {
         extractionProgress = 0
         errorMessage = nil
         
+        let audioDuration = parseDurationString(musicItem.duration)
+        
         AudioExtractor.shared.extractAudio(
             from: musicItem.videoURL,
+            duration: audioDuration,
             progress: { [weak self] progress in
                 DispatchQueue.main.async {
                     self?.extractionProgress = progress
@@ -53,6 +56,16 @@ class MusicPlayerViewModel: ObservableObject {
                 }
             }
         )
+    }
+    
+    private func parseDurationString(_ durationStr: String) -> TimeInterval {
+        let components = durationStr.components(separatedBy: ":")
+        if components.count == 2 {
+            let minutes = Double(components[0]) ?? 0
+            let seconds = Double(components[1]) ?? 0
+            return minutes * 60 + seconds
+        }
+        return 180.0
     }
     
     private func playAudio(from url: URL) {
@@ -114,14 +127,6 @@ class MusicPlayerViewModel: ObservableObject {
     }
     
     func stop() {
-        player?.pause()
-        player = nil
-        isPlaying = false
-        currentTime = 0
-        duration = 0
-        currentMusic = nil
-        errorMessage = nil
-        
         if let timeObserver = timeObserver {
             player?.removeTimeObserver(timeObserver)
             self.timeObserver = nil
@@ -130,6 +135,14 @@ class MusicPlayerViewModel: ObservableObject {
         statusObserver = nil
         durationObserver?.invalidate()
         durationObserver = nil
+        
+        player?.pause()
+        player = nil
+        isPlaying = false
+        currentTime = 0
+        duration = 0
+        currentMusic = nil
+        errorMessage = nil
     }
     
     func seek(to time: TimeInterval) {
