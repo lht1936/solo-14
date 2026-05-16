@@ -188,87 +188,111 @@ struct ContentView: View {
         VStack(spacing: 0) {
             Divider()
             
-            VStack(spacing: 12) {
-                if let currentMusic = playerViewModel.currentMusic {
-                    HStack(spacing: 16) {
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(currentMusic.title)
-                                .font(.headline)
-                                .lineLimit(1)
-                            
-                            Text(currentMusic.author)
-                                .font(.subheadline)
+            VStack(spacing: 8) {
+                if let errorMessage = playerViewModel.errorMessage {
+                    HStack {
+                        Image(systemName: "exclamationmark.triangle.fill")
+                            .foregroundColor(.orange)
+                        Text(errorMessage)
+                            .font(.caption)
+                            .foregroundColor(.orange)
+                        Spacer()
+                        Button(action: {
+                            playerViewModel.errorMessage = nil
+                        }) {
+                            Image(systemName: "xmark.circle.fill")
                                 .foregroundColor(.secondary)
                         }
-                        
-                        Spacer()
-                        
-                        if playerViewModel.isExtracting {
-                            ProgressView(value: playerViewModel.extractionProgress)
-                                .progressViewStyle(.linear)
-                                .frame(width: 100)
-                            
-                            Text("提取音频中...")
-                                .font(.caption)
-                                .foregroundColor(.secondary)
-                        } else {
-                            Button(action: {
-                                playerViewModel.togglePlayPause()
-                            }) {
-                                Image(systemName: playerViewModel.isPlaying ? "pause.fill" : "play.fill")
-                                    .font(.title)
-                                    .foregroundColor(.accentColor)
-                            }
-                            .buttonStyle(.plain)
-                            
-                            Button(action: {
-                                playerViewModel.stop()
-                            }) {
-                                Image(systemName: "stop.fill")
-                                    .font(.title2)
+                        .buttonStyle(.plain)
+                    }
+                    .padding(.horizontal, 20)
+                    .padding(.top, 8)
+                }
+                
+                VStack(spacing: 12) {
+                    if let currentMusic = playerViewModel.currentMusic {
+                        HStack(spacing: 16) {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(currentMusic.title)
+                                    .font(.headline)
+                                    .lineLimit(1)
+                                
+                                Text(currentMusic.author)
+                                    .font(.subheadline)
                                     .foregroundColor(.secondary)
                             }
-                            .buttonStyle(.plain)
                             
-                            VStack(spacing: 4) {
-                                Slider(value: Binding(
-                                    get: { playerViewModel.currentTime },
-                                    set: { playerViewModel.seek(to: $0) }
-                                ), in: 0...max(playerViewModel.duration, 1))
-                                .accentColor(.accentColor)
-                                
-                                HStack {
-                                    Text(formatTime(playerViewModel.currentTime))
-                                    Spacer()
-                                    Text(formatTime(playerViewModel.duration))
+                            Spacer()
+                            
+                            if playerViewModel.isExtracting {
+                                HStack(spacing: 8) {
+                                    ProgressView(value: playerViewModel.extractionProgress)
+                                        .progressViewStyle(.linear)
+                                        .frame(width: 100)
+                                    
+                                    Text("提取音频中...")
+                                        .font(.caption)
+                                        .foregroundColor(.secondary)
                                 }
-                                .font(.caption)
-                                .foregroundColor(.secondary)
-                            }
-                            .frame(width: 200)
-                            
-                            HStack(spacing: 4) {
-                                Image(systemName: "speaker.fill")
+                            } else {
+                                Button(action: {
+                                    playerViewModel.togglePlayPause()
+                                }) {
+                                    Image(systemName: playerViewModel.isPlaying ? "pause.fill" : "play.fill")
+                                        .font(.title)
+                                        .foregroundColor(.accentColor)
+                                }
+                                .buttonStyle(.plain)
+                                
+                                Button(action: {
+                                    playerViewModel.stop()
+                                }) {
+                                    Image(systemName: "stop.fill")
+                                        .font(.title2)
+                                        .foregroundColor(.secondary)
+                                }
+                                .buttonStyle(.plain)
+                                
+                                VStack(spacing: 4) {
+                                    Slider(value: Binding(
+                                        get: { playerViewModel.currentTime },
+                                        set: { playerViewModel.seek(to: $0) }
+                                    ), in: 0...max(playerViewModel.duration, 1))
+                                    .accentColor(.accentColor)
+                                    
+                                    HStack {
+                                        Text(formatTime(playerViewModel.currentTime))
+                                        Spacer()
+                                        Text(formatTime(playerViewModel.duration))
+                                    }
                                     .font(.caption)
                                     .foregroundColor(.secondary)
+                                }
+                                .frame(width: 200)
                                 
-                                Slider(value: $playerViewModel.volume, in: 0...1)
-                                    .accentColor(.secondary)
-                                    .frame(width: 80)
+                                HStack(spacing: 4) {
+                                    Image(systemName: "speaker.fill")
+                                        .font(.caption)
+                                        .foregroundColor(.secondary)
+                                    
+                                    Slider(value: $playerViewModel.volume, in: 0...1)
+                                        .accentColor(.secondary)
+                                        .frame(width: 80)
+                                }
                             }
                         }
-                    }
-                } else {
-                    HStack {
-                        Text("未在播放")
-                            .foregroundColor(.secondary)
-                        
-                        Spacer()
+                    } else {
+                        HStack {
+                            Text("未在播放")
+                                .foregroundColor(.secondary)
+                            
+                            Spacer()
+                        }
                     }
                 }
+                .padding(.horizontal, 20)
+                .padding(.vertical, 12)
             }
-            .padding(.horizontal, 20)
-            .padding(.vertical, 12)
             .background(Color(NSColor.controlBackgroundColor))
         }
     }
